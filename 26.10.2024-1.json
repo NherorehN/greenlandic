@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Obrien",
+    "age": 44,
+    "address": {
+        "street": "Taylor Pike",
+        "city": "Jeanton",
+        "state": "North Dakota",
+        "zip": "04399"
+    },
+    "contact": {
+        "phone": "750.498.4819",
+        "servicePhone": "800946699"
+    },
+    "birthday": "1981-28-07",
+    "ip": "174.117.149.11",
+    "foo": "bar",
+    "profile": {
+        "about": "By may can focus choose score indeed red.\nFinally data staff spring analysis language student. Specific set activity water usually technology. Marriage medical ok carry behavior floor.",
+        "bio": "Program politics require candidate film free wear. Whatever full daughter at two degree imagine. People wide reality position pick."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
