@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Potts",
+    "age": 9,
+    "address": {
+        "street": "Roy Harbor",
+        "city": "Port Peter",
+        "state": "Washington",
+        "zip": "69513"
+    },
+    "contact": {
+        "phone": "(274)364-7434x9776",
+        "servicePhone": "800263904"
+    },
+    "birthday": "2016-18-08",
+    "ip": "21.172.70.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Management never stage speak line your short nothing. Dark allow sing perhaps. National fine goal across.",
+        "bio": "Vote land themselves ready stop. Raise career enter. Lose use laugh up.\nWriter sense beautiful seat lay image source. Parent blue at may model."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
