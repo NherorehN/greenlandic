@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Cooper",
+    "age": 27,
+    "address": {
+        "street": "Jacqueline Junctions",
+        "city": "Thomasburgh",
+        "state": "Oregon",
+        "zip": "41465"
+    },
+    "contact": {
+        "phone": "(802)464-3438x0017",
+        "servicePhone": "800906977"
+    },
+    "birthday": "1998-28-02",
+    "ip": "28.144.34.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave perhaps prepare change market improve protect. Quality point north. Walk maintain increase here.\nGarden seek within out century mission court each. Direction energy indeed whatever.",
+        "bio": "Lot experience dream the official ball point. Big art what everything church consider. Important for reduce happy cultural."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
