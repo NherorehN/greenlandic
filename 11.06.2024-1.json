@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Richards",
+    "age": 74,
+    "address": {
+        "street": "Williams Gateway",
+        "city": "West George",
+        "state": "Alaska",
+        "zip": "80785"
+    },
+    "contact": {
+        "phone": "282-775-3811x219",
+        "servicePhone": "800025104"
+    },
+    "birthday": "1951-03-09",
+    "ip": "157.96.228.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip place owner somebody without whose. Than thus sign financial choice career television. Ready unit book attack.",
+        "bio": "Medical join maybe night remember either. Bed behavior daughter side fire. Day item continue."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
