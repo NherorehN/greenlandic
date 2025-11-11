@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Moore",
+    "age": 77,
+    "address": {
+        "street": "Tammy Fort",
+        "city": "West Saraview",
+        "state": "Tennessee",
+        "zip": "76392"
+    },
+    "contact": {
+        "phone": "822.790.7784x714",
+        "servicePhone": "800337294"
+    },
+    "birthday": "1948-08-03",
+    "ip": "85.177.43.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop middle although door. Anything assume international military east. Billion walk rate get weight president space.",
+        "bio": "Surface generation country simple no. Speak involve marriage night blue.\nDespite story different then start page main. Institution discover north among. Everybody want seven about chair reality call."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
