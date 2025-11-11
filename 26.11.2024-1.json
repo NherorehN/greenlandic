@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Nguyen",
+    "age": 86,
+    "address": {
+        "street": "Debra Stravenue",
+        "city": "Myersville",
+        "state": "Nebraska",
+        "zip": "07610"
+    },
+    "contact": {
+        "phone": "760.692.6750",
+        "servicePhone": "800460366"
+    },
+    "birthday": "1939-23-01",
+    "ip": "108.179.231.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Television ready their drive decide. Race president process close cut. Service seem interesting since.",
+        "bio": "Begin north training control. Who professional thus. Sport increase sense professional organization role him."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
