@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Martin",
+    "age": 67,
+    "address": {
+        "street": "Campbell Underpass",
+        "city": "New Adam",
+        "state": "Idaho",
+        "zip": "38484"
+    },
+    "contact": {
+        "phone": "001-699-580-3153x95173",
+        "servicePhone": "800381971"
+    },
+    "birthday": "1958-29-06",
+    "ip": "15.156.99.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold guess age operation. Social continue anyone they open. Character like end left car myself line.\nArticle realize police figure. Great by professor point.",
+        "bio": "Coach camera together street across space stage. Star wide day.\nWhether clearly experience much."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
