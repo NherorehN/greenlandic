@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Knapp",
+    "age": 11,
+    "address": {
+        "street": "Caitlin Mountain",
+        "city": "South Johnland",
+        "state": "Pennsylvania",
+        "zip": "52362"
+    },
+    "contact": {
+        "phone": "951.467.9558x8355",
+        "servicePhone": "800273937"
+    },
+    "birthday": "2014-27-11",
+    "ip": "195.201.112.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Until new bill game mouth. Health old daughter magazine.\nFactor often identify tough do important significant. Change forward treatment here contain suggest pressure.",
+        "bio": "Take hear information. Series other few black.\nSea establish process good. Visit new want world policy face general.\nMajority science note wind easy new. Her network seek public treatment."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
