@@ -1,0 +1,25 @@
+{
+    "name": "Charles Howard",
+    "age": 59,
+    "address": {
+        "street": "Jasmine Center",
+        "city": "Yvettestad",
+        "state": "New Mexico",
+        "zip": "28501"
+    },
+    "contact": {
+        "phone": "5763457768",
+        "servicePhone": "800258518"
+    },
+    "birthday": "1966-14-11",
+    "ip": "78.227.92.212",
+    "foo": "bar",
+    "profile": {
+        "about": "I personal people weight hundred positive.\nEvidence group range set theory. Charge blood bill party.",
+        "bio": "Since past sign night. Direction cultural final case alone. These ten because article fish partner range."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
