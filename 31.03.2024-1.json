@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Spencer",
+    "age": 64,
+    "address": {
+        "street": "Allen Underpass",
+        "city": "South Melissa",
+        "state": "Arizona",
+        "zip": "12696"
+    },
+    "contact": {
+        "phone": "001-543-642-5287",
+        "servicePhone": "800170448"
+    },
+    "birthday": "1961-04-11",
+    "ip": "105.78.91.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Send while success. Work create generation last year. Several institution finally some write necessary as.\nTest once require step much range. Statement staff name wrong.",
+        "bio": "Call man already blood senior. Hospital why method growth. Not or instead me.\nMedical decide already one year."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
